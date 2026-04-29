@@ -1,0 +1,19 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Datos personales y sensibles (CRÍTICO)
+Files/
+consultas/
+*.xlsx
+*.csv
+#py aun no terminado
+conteo_semi.py
+# Cache de Python
+__pycache__/
+*.py[cod]
+
+# Configuración de editores
+.vscode/
+.idea/
